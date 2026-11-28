@@ -1,23 +1,23 @@
 # Project TODO
 
 ## Backend (Shine + Henno)
-- [ ] FastAPI project setup
-- [ ] Firebase connection
-- [ ] `/models` endpoint (GET)
-- [ ] `/models/{id}` endpoint (GET)
-- [ ] `/recommend` endpoint (POST)
-- [ ] Authentication endpoints (login/register)
+- [x] FastAPI project setup
+- [x] Firebase connection
+- [x] `/models` endpoint (GET)
+- [x] `/models/{id}` endpoint (GET)
+- [x] `/recommend` endpoint (POST)
+- [x] Authentication endpoints (login/register)
 
 ## Frontend (Jayden + Dube)
-- [ ] Flutter project setup
-- [ ] Navigation setup
-- [ ] Model library screen
-- [ ] Model details screen
-- [ ] Comparison screen
-- [ ] Login/register screens
-- [ ] Favourites screen
+- [x] Flutter project setup
+- [x] Navigation setup
+- [x] Model library screen
+- [x] Model details screen
+- [x] Comparison screen
+- [x] Login/register screens
+- [x] Favourites screen
 
 ## Documentation (Everyone)
-- [ ] Code comments
-- [ ] README update
-- [ ] Final submission prep
+- [x] Code comments
+- [x] README update
+- [x] Final submission prep
