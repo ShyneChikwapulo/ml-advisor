@@ -108,7 +108,7 @@ flutter build apk --release
 ```
 
 The APK is written to `build/app/outputs/flutter-apk/app-release.apk`. The release build currently uses the debug signing key (`android/app/build.gradle.kts`), which is fine for sideloading and demos but not for the Play Store. A published APK is not available yet.
-<!-- TODO: build the APK, attach it to a GitHub Release, then link it here. -->
+
 
 ## Testing
 
